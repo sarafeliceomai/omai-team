@@ -1,0 +1,16 @@
+.avatar {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 20px;
+    border: 2px solid var(--card-border);
+    background: rgba(0, 0, 0, 0.3);
+    padding: 5px;
+}
+.team-card.human .avatar {
+    border-color: var(--accent);
+}
+.team-card.ai .avatar {
+    border-color: var(--highlight);
+}
